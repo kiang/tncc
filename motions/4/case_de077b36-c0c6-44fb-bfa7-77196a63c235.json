@@ -16,7 +16,7 @@
     "DoneDesc": "一、經第4屆第8次定期會第26次會（115年10月14日）審議通過（內容如大會決議表）。\r\n二、於同次會（115年10月14日）經復議討論通過（如大會復議後決議）。",
     "SendDate": "2026\/10\/20",
     "SendNumber": "南議財經字第 1150010207號",
-    "DoDesc": "臺南市政府115年10月22日府民人字第1151582468號函覆詳附件1。\r\n臺南市政府115年11月20日府民生字第1151684206號函覆詳附件2。\r\n臺南市政府115年11月24日府秘總字第1150011322號函覆詳附件3。\r\n\r\n",
+    "DoDesc": "臺南市政府115年10月22日府民人字第1151582468號函覆詳附件1。\r\n臺南市政府115年11月20日府民生字第1151684206號函覆詳附件2。\r\n臺南市政府115年11月24日府秘總字第1150011322號函覆詳附件3。\r\n臺南市議會115年11月9日南議總務字第1150010952號函覆詳附件4。\r\n臺南市議會115年11月10日南議總務字第1150010942號函覆詳附件5。\r\n臺南市議會115年11月27日南議人字第1150011249號函覆詳附件6。\r\n臺南市政府115年12月3日府新際字第1151694337號函覆詳附件7。\r\n臺南市政府115年12月1日府都規字第1151701538號函覆詳附件8。\r\n\r\n",
     "AttList": [
         {
             "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=53f1c9f5-6695-4fce-a223-809703a72dcf",
@@ -43,6 +43,31 @@
         {
             "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=84c2066d-bd5f-4de1-8f3e-546afb7a60c4",
             "FileName": "3.秘書處-市政中心辦公廳舍修建工程等經費動支.pdf",
+            "ErrorMessage": ""
+        },
+        {
+            "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=2cab5daa-2066-42b5-abd3-b1dffae27418",
+            "FileName": "4.議會-臺南市議會應增設電動車快充充電站.pdf",
+            "ErrorMessage": ""
+        },
+        {
+            "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=028290fd-ce58-4327-9a0a-abe0cef524f5",
+            "FileName": "5.議會-員工訂製工作服等經費每2年編列一次經費辦理.pdf",
+            "ErrorMessage": ""
+        },
+        {
+            "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=baac375a-ccdb-4cd5-91ce-a54c3c94b83d",
+            "FileName": "6.議會-須訂定議會人員加班規定送議會備查.pdf",
+            "ErrorMessage": ""
+        },
+        {
+            "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=e9925eb0-6cb1-45e5-a511-0afe23a611b7",
+            "FileName": "7.新聞處-限於新聞人員方的動支.pdf",
+            "ErrorMessage": ""
+        },
+        {
+            "DownloadURL": "https:\/\/bill.tncc.gov.tw\/NoPaperMeeting_TNCC\/Api\/WEB017_DownloadFile.ashx?attno=3b17771f-6ae1-429d-a086-d38faaa46c06",
+            "FileName": "8.地政局-創意設計園區專業用地面積過大建請重新檢討.pdf",
             "ErrorMessage": ""
         }
     ],
@@ -75,6 +100,6 @@
     "ThirdDesc": "照二讀會意見通過。",
     "ExecuteReDate": "2026\/10\/22",
     "ExecuteReNumber": "府民人字第 1151582468號",
-    "ExecuteReMemo": "臺南市政府115年10月22日府民人字第1151582468號函覆詳附件1。\r\n臺南市政府115年11月20日府民生字第1151684206號函覆詳附件2。\r\n臺南市政府115年11月24日府秘總字第1150011322號函覆詳附件3。\r\n\r\n",
+    "ExecuteReMemo": "臺南市政府115年10月22日府民人字第1151582468號函覆詳附件1。\r\n臺南市政府115年11月20日府民生字第1151684206號函覆詳附件2。\r\n臺南市政府115年11月24日府秘總字第1150011322號函覆詳附件3。\r\n臺南市議會115年11月9日南議總務字第1150010952號函覆詳附件4。\r\n臺南市議會115年11月10日南議總務字第1150010942號函覆詳附件5。\r\n臺南市議會115年11月27日南議人字第1150011249號函覆詳附件6。\r\n臺南市政府115年12月3日府新際字第1151694337號函覆詳附件7。\r\n臺南市政府115年12月1日府都規字第1151701538號函覆詳附件8。\r\n\r\n",
     "ErrorMessage": ""
 }
